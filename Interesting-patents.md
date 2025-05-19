@@ -1,0 +1,1 @@
+ARRI / Nittoh https://patents.google.com/patent/US11536935B2/en - 50mm f1.8?
