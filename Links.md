@@ -5,3 +5,5 @@
 [Zhong Fu](https://www.zhihu.com/people/hui-shou-xiang-lai-xiao-se-chu-64-74)
 
 [Gordon?](https://www.zhihu.com/people/xgordon)
+
+[AllPhotoLenses CZ 50mm f1.4](https://allphotolenses.com/lenses/item/c_832.html)
