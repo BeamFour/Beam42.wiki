@@ -7,3 +7,5 @@
 [Gordon?](https://www.zhihu.com/people/xgordon)
 
 [AllPhotoLenses CZ 50mm f1.4](https://allphotolenses.com/lenses/item/c_832.html)
+
+https://www.zeiss.com/consumer-products/int/service/download-center/historical-products/photography.html
