@@ -9,3 +9,5 @@
 [AllPhotoLenses CZ 50mm f1.4](https://allphotolenses.com/lenses/item/c_832.html)
 
 https://www.zeiss.com/consumer-products/int/service/download-center/historical-products/photography.html
+
+[Minolta 58mm f1.2](https://www.678vintagecameras.ca/blog/rokkor-tales-minoltas-fab-fifty-eights)
