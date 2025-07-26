@@ -15,3 +15,5 @@ https://www.zeiss.com/consumer-products/int/service/download-center/historical-p
 [Minolta 58mm f1.2](https://www.678vintagecameras.ca/blog/rokkor-tales-minoltas-fab-fifty-eights)
 
 [OM System](https://esif.world-traveller.org/om-sif/lensgroup.htm)
+
+https://minolta.su/lenses-reviews-tests-and-comparisons-the-list/
