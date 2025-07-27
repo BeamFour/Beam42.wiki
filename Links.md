@@ -16,6 +16,8 @@ https://www.zeiss.com/consumer-products/int/service/download-center/historical-p
 
 [OM System](https://esif.world-traveller.org/om-sif/lensgroup.htm)
 
+[Nikkor Discontinued](https://nij.nikon.com/products/nikkor/discontinue_fmount/)
+
 https://mikeeckman.com/
 https://leica-copies-japan.com/CanonLensesFlashAccs.html
 
