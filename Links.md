@@ -16,6 +16,8 @@ https://www.zeiss.com/consumer-products/int/service/download-center/historical-p
 
 [OM System](https://esif.world-traveller.org/om-sif/lensgroup.htm)
 
+http://www.wetzlar-historica-italia.it/Leitz_Summilux_M_35mm_1,4.html
+
 [Nikkor Discontinued](https://nij.nikon.com/products/nikkor/discontinue_fmount/)
 
 https://mikeeckman.com/
