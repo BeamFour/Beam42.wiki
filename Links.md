@@ -24,3 +24,5 @@ https://mikeeckman.com/
 https://leica-copies-japan.com/CanonLensesFlashAccs.html
 
 https://minolta.su/lenses-reviews-tests-and-comparisons-the-list/
+
+https://www.pentaxforums.com/forums/48-pentax-medium-format/299989-block-diagrams-every-645-series-lens.html
