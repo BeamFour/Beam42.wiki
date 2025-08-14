@@ -56,3 +56,5 @@ nikon 18mm f3.5 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S48-029429/11/en
 konica https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S47-001908/12/en 300mm f4.5
 
 Canon 200mm f5.6 fluorite https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S46-014423/12/en
+
+Leitz 800mm f6.3 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S45-028830/12/en
