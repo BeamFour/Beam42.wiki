@@ -40,3 +40,5 @@ Japanese patent ultra -micro nikkor https://www.j-platpat.inpit.go.jp/c1801/PU/J
 Canon telephoto https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S48-101122/11/en
 
 canon https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S48-101121/11/en
+
+Canon https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S48-101120/11/en
