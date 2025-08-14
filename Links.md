@@ -45,6 +45,8 @@ Canon https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S48-101120/11/en
 
 Nikon 13mm https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S48-090523/11/en - many examples
 
+Nikon 13mm https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S47-027021/11/en
+
 nikon 15mm f5.6 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S48-071634/11/en
 
 nikon 15mm f5.6 aspherical https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S48-071633/11/en
