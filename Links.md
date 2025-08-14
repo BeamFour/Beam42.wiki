@@ -42,3 +42,5 @@ Canon telephoto https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S48-101122/11/en
 canon https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S48-101121/11/en
 
 Canon https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S48-101120/11/en
+
+Nikon 13mm https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S48-090523/11/en - many examples
