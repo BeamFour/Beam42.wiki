@@ -28,3 +28,5 @@ https://minolta.su/lenses-reviews-tests-and-comparisons-the-list/
 https://www.pentaxforums.com/forums/48-pentax-medium-format/299989-block-diagrams-every-645-series-lens.html
 
 Zeiss 15mm https://patents.google.com/patent/US3864026A/en
+
+Canon Fluorite https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S47-008109/12/en
