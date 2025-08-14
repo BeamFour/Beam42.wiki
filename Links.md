@@ -36,3 +36,5 @@ Asahi 1000mm f5.6 fluorite? https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S44-02
 Tele https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S44-008878/22/en
 
 Japanese patent ultra -micro nikkor https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S42-012102/12/en
+
+Canon telephoto https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S48-101122/11/en
