@@ -52,3 +52,5 @@ nikon 15mm f5.6 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S48-071634/11/en
 nikon 15mm f5.6 aspherical https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S48-071633/11/en
 
 nikon 18mm f3.5 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S48-029429/11/en
+
+konica https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S47-001908/12/en 300mm f4.5
