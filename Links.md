@@ -31,4 +31,4 @@ Zeiss 15mm https://patents.google.com/patent/US3864026A/en
 
 Canon Fluorite 500mm https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S47-008109/12/en
 
-1000mm f5.6 fluorite? https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S44-024069/12/en
+Asahi 1000mm f5.6 fluorite? https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S44-024069/12/en
