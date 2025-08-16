@@ -58,3 +58,5 @@ konica https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S47-001908/12/en 300mm f4.5
 Canon 200mm f5.6 fluorite https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S46-014423/12/en
 
 Leitz 800mm f6.3 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S45-028830/12/en
+
+Asahi 85mm ultra achromat https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S43-026269/12/en
