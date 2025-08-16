@@ -64,3 +64,5 @@ Leitz 800mm f6.3 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S45-028830/12/en
 Asahi 85mm ultra achromat https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S43-026269/12/en
 
 Asahi 1000mm f5.6 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S44-024069/12/en
+
+Canon 14mm f2.8 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S57-064716/11/en
