@@ -84,3 +84,7 @@ Chiyoda (minolta?) 100mm f3.5 ? https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S3
 Olympus PEN 60mm f1.5 ? https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S38-009224/12/en
 
 Olympus PEN 40mm f1.2 ? https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S42-005581/12/en
+
+## Zeiss
+
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S50-008527/11/en - 
