@@ -79,7 +79,7 @@ Canon 1000mm f11 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S49-029133/11/en
 
 Olympus PEN 28mm f2.8 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S39-018282/22/en
 
-Olympum PEN 100mm f3.5 ? https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S34-005384/12/en
+Chiyoda (minolta?) 100mm f3.5 ? https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S34-005384/12/en
 
 Olympus PEN 60mm f1.5 ? https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S38-009224/12/en
 
