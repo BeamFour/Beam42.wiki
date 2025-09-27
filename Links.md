@@ -94,3 +94,7 @@ https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S50-008527/11/en -
 ## Minolta
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S49-023891/12/en - f1.4 50mm?
+
+## Canon
+
+https://sistemacanonfd.blogspot.com/
