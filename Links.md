@@ -16,6 +16,10 @@ https://www.zhihu.com/people/hui-shou-xiang-lai-xiao-se-chu-64-74
 
 https://www.zhihu.com/people/iami-17
 
+https://www.wavechaser.xyz/
+
+https://www.xiaohongshu.com/user/profile/6263d49c000000002102273c
+
 https://pentaxlens.hatenablog.com/
 
 https://douglasviewfinder.blogspot.com/p/known-pentax-lens-designs-and-designers.html
