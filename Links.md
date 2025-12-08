@@ -6,6 +6,16 @@
 
 [Gordon?](https://www.zhihu.com/people/xgordon)
 
+https://www.zhihu.com/people/bruce-dewey
+
+https://www.zhihu.com/people/liu-che-32-54
+
+https://www.zhihu.com/people/lu-guo-ning-jie
+
+https://www.zhihu.com/people/hui-shou-xiang-lai-xiao-se-chu-64-74
+
+https://www.zhihu.com/people/iami-17
+
 https://pentaxlens.hatenablog.com/
 
 https://douglasviewfinder.blogspot.com/p/known-pentax-lens-designs-and-designers.html
