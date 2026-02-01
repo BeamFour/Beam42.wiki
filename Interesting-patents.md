@@ -5,3 +5,7 @@ Minolta - telephoto https://worldwide.espacenet.com/patent/search?q=pn%3DJPS5746
 Minolta - telephoto https://patents.google.com/patent/US4126378A/en
 
 Sigma 28-45mm https://www.j-platpat.inpit.go.jp/c1801/PU/JP-2025-116419/11/en
+
+Sigma 14mm f1.4 https://patents.google.com/patent/JP2024011096A/en
+
+Sigma 14mm f2 https://patents.google.com/patent/JP2020129022A/en
