@@ -13,3 +13,5 @@ Sigma 14mm f2 https://patents.google.com/patent/JP2020129022A/en
 Mamiya APO https://www.j-platpat.inpit.go.jp/c1801/PU/JP-H11-052234/11/en
 
 Mamiya APO https://www.j-platpat.inpit.go.jp/c1801/PU/JP-H10-206729/11/en
+
+Mamiya APO https://www.j-platpat.inpit.go.jp/c1801/PU/JP-H11-271610/11/en
