@@ -8,6 +8,7 @@
 * 1974 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S51-043917/11/en 300mm
 * 1974 https://patents.google.com/patent/US4113357A 600mm f5.6 ED-IF 
 * 1975 https://worldwide.espacenet.com/patent/search?q=pn%3DJPS5255639A 
+* 1975 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S52-055639/11/en - possibly 600mm f5.6 and 1200mm f11
 * 1977 https://patents.google.com/patent/US4176913A/en 200mm f2
 * 1978 https://patents.google.com/patent/US4176913A/en
 * 1979 https://patents.google.com/patent/US4338001A/en 180mm f2.8
