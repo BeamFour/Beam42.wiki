@@ -8,6 +8,7 @@
 
 * 2003 https://web.archive.org/web/20030713214604/http://www.hikari-g.co.jp/parts/photo/HIKARI%20ver0111All.xls
 * http://www.newportglass.com/OPTGLA3.htm
+* https://www.ripplon.com/LensForge/glass-catalog-content.html
 
 # Nikon glass patents
 
