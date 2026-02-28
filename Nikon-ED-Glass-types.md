@@ -13,7 +13,12 @@
 * 1978 https://patents.google.com/patent/US4176913A/en
 * 1979 https://patents.google.com/patent/US4338001A/en 180mm f2.8
 
+# Transition nd=1.50032 vd=82.3
+
+* 1981 https://patents.google.com/patent/US4468097A 80-200mm f2.8
+
 # Early FKH1? n1=1.49782 ν1=82.3 
 
+* 1981 https://patents.google.com/patent/US4452513A 200-400mm 
 * 1983 https://patents.google.com/patent/US4732459A/en
 
