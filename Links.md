@@ -112,3 +112,7 @@ https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S49-023891/12/en - f1.4 50mm?
 ## Canon
 
 https://sistemacanonfd.blogspot.com/
+
+## Ricoh Pentax
+
+https://www.jstage.jst.go.jp/article/photogrst/84/3/84_196/_article/-char/en
