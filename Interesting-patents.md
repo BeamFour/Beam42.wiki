@@ -19,3 +19,5 @@ Mamiya APO https://www.j-platpat.inpit.go.jp/c1801/PU/JP-H10-206729/11/en
 Mamiya APO https://www.j-platpat.inpit.go.jp/c1801/PU/JP-H11-271610/11/en
 
 Asahi 1000 f5.6 with fluorite JP 1969-24069 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S44-024069/12/en
+
+Z Nikkor 85mm f1.2? https://patentscope.wipo.int/search/en/detail.jsf?docId=US476392222&_cid=P10-MNCCFB-30312-1
