@@ -1,3 +1,5 @@
+Nikon 70-300mm f2.8-4.0 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-2026-100122/11/en
+
 ARRI / Nittoh https://patents.google.com/patent/US11536935B2/en - 50mm f1.8?
 
 Minolta - telephoto https://worldwide.espacenet.com/patent/search?q=pn%3DJPS5746223A
