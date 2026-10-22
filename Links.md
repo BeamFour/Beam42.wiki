@@ -20,6 +20,8 @@ https://www.wavechaser.xyz/
 
 https://www.xiaohongshu.com/user/profile/6263d49c000000002102273c
 
+https://www.zhihu.com/people/ba-zhong-59-87
+
 https://pentaxlens.hatenablog.com/
 
 https://douglasviewfinder.blogspot.com/p/known-pentax-lens-designs-and-designers.html
